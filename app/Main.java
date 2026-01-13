@@ -1,5 +1,4 @@
 public class Main {
-
     static void main(String[] args){
 
         short sum = 0;
